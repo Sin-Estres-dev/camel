@@ -100,7 +100,7 @@
         <commons-exec-version>1.3</commons-exec-version>
         <commons-io-version>2.13.0</commons-io-version>
         <commons-lang-version>2.6</commons-lang-version>
-        <commons-lang3-version>3.13.0</commons-lang3-version>
+        <commons-lang3-version>3.18.0</commons-lang3-version>
         <commons-logging-version>1.2</commons-logging-version>
         <commons-math3-version>3.6.1</commons-math3-version>
         <commons-net-version>3.9.0</commons-net-version>
@@ -303,7 +303,7 @@
         <libphonenumber-version>8.13.20</libphonenumber-version>
         <!-- virtual dependency only used by Eclipse m2e -->
         <lifecycle-mapping-version>1.0.0</lifecycle-mapping-version>
-        <log4j2-version>2.20.0</log4j2-version>
+        <log4j2-version>2.25.3</log4j2-version>
         <logback-version>1.4.8</logback-version>
         <lucene-version>9.7.0</lucene-version>
         <lightcouch-version>0.2.0</lightcouch-version>
@@ -312,7 +312,7 @@
         <!-- needed from tooling/archetypes -->
         <maven-version>3.9.4</maven-version>
         <maven-antrun-plugin-version>3.1.0</maven-antrun-plugin-version>
-        <maven-archetype-plugin-version>3.2.1</maven-archetype-plugin-version>
+        <maven-archetype-plugin-version>3.3.0</maven-archetype-plugin-version>
         <maven-archetype-packaging-version>3.2.1</maven-archetype-packaging-version>
         <maven-owasp-plugin-version>8.4.0</maven-owasp-plugin-version>
         <maven-jar-plugin-version>3.3.0</maven-jar-plugin-version>
@@ -380,7 +380,7 @@
         <pooled-jms-version>3.1.3</pooled-jms-version>
         <properties-maven-plugin-version>1.1.0</properties-maven-plugin-version>
         <proto-google-common-protos-version>2.22.0</proto-google-common-protos-version>
-        <protobuf-version>3.23.4</protobuf-version>
+        <protobuf-version>3.25.5</protobuf-version>
         <protobuf-maven-plugin-version>0.6.1</protobuf-maven-plugin-version>
         <protonpack-version>1.8</protonpack-version>
         <protostream-version>4.6.2.Final</protostream-version>
